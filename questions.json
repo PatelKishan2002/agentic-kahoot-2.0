@@ -1,0 +1,394 @@
+[
+  {
+    "id": 1,
+    "question": "What was Cisco's AI infrastructure order value in Q1 FY2026?",
+    "options": [
+      "A. $3.0 billion",
+      "B. $1.3 billion",
+      "C. $922 million",
+      "D. $2 billion"
+    ],
+    "shapes": ["triangle", "diamond", "circle", "square"],
+    "timeRemaining": 60,
+    "correctAnswer": "B"
+  },
+  {
+    "id": 2,
+    "question": "Why did Cisco's security revenue decline 2% in Q1 despite overall revenue growth of 8%?",
+    "options": [
+      "A. Increased competition from next-gen firewall vendors",
+      "B. Splunk cloud subscription mix shift and legacy product declines",
+      "C. Cybersecurity budget cuts across enterprise customers",
+      "D. Delayed security product launches in Q1"
+    ],
+    "shapes": ["triangle", "diamond", "circle", "square"],
+    "timeRemaining": 60,
+    "correctAnswer": "B"
+  },
+  {
+    "id": 3,
+    "question": "What is Cisco's primary strategic priority for AI infrastructure growth through FY2026?",
+    "options": [
+      "A. Expanding sovereign cloud partnerships in Europe",
+      "B. Launching next-generation Wi-Fi 7 across all segments",
+      "C. Achieving 2x hyperscaler orders vs FY2025 with Silicon One systems",
+      "D. Integrating Splunk into security portfolio for mid-teens growth"
+    ],
+    "shapes": ["triangle", "diamond", "circle", "square"],
+    "timeRemaining": 60,
+    "correctAnswer": "C"
+  },
+  {
+    "id": 4,
+    "question": "How many parameters does Nu Holdings' nuFormer foundation model contain?",
+    "options": [
+      "A. 600 billion parameters",
+      "B. 117 million parameters",
+      "C. 330 million parameters",
+      "D. 1 trillion parameters"
+    ],
+    "shapes": ["triangle", "diamond", "circle", "square"],
+    "timeRemaining": 60,
+    "correctAnswer": "C"
+  },
+  {
+    "id": 5,
+    "question": "Why did Nu Holdings' net interest margin contract 40 bps despite 42% YoY credit portfolio growth?",
+    "options": [
+      "A. Higher cost of funding driven by increased SELIC rates",
+      "B. Credit loss allowances increased significantly quarter-over-quarter",
+      "C. Portfolio mix shift toward lower-yield secured lending now ~35% of total",
+      "D. Mexican interchange fee caps reduced revenue from credit cards"
+    ],
+    "shapes": ["triangle", "diamond", "circle", "square"],
+    "timeRemaining": 60,
+    "correctAnswer": "C"
+  },
+  {
+    "id": 6,
+    "question": "What is Nu's primary constraint in achieving immediate profitability in Mexico operations?",
+    "options": [
+      "A. Regulatory challenges with Mexican banking authorities",
+      "B. Strategic choice to optimize for growth over short-term profitability",
+      "C. High customer acquisition costs exceeding Brazil benchmarks",
+      "D. Limited deposit funding base with 15% loan-to-deposit ratio"
+    ],
+    "shapes": ["triangle", "diamond", "circle", "square"],
+    "timeRemaining": 60,
+    "correctAnswer": "B"
+  },
+  {
+    "id": 7,
+    "question": "What percentage of China's WFE market was Applied Materials restricted from in FY2025?",
+    "options": [
+      "A. 10% of China market",
+      "B. 15% of China market",
+      "C. 20%+ of China market",
+      "D. 28% of China market"
+    ],
+    "shapes": ["triangle", "diamond", "circle", "square"],
+    "timeRemaining": 60,
+    "correctAnswer": "C"
+  },
+  {
+    "id": 8,
+    "question": "Why does Applied Materials expect revenue growth weighted to calendar H2 2026?",
+    "options": [
+      "A. Completion of Epic Center facility enabling higher production",
+      "B. China trade restrictions expected to ease mid-2026",
+      "C. Leading-edge foundry/DRAM production ramps require multi-quarter buildup",
+      "D. Supply chain constraints clearing by Q3 2026"
+    ],
+    "shapes": ["triangle", "diamond", "circle", "square"],
+    "timeRemaining": 60,
+    "correctAnswer": "C"
+  },
+  {
+    "id": 9,
+    "question": "What is Applied's key competitive advantage in gate-all-around transistor transition?",
+    "options": [
+      "A. Exclusive partnerships with TSMC and Samsung foundries",
+      "B. ProVision 10 e-beam metrology with 10x speed increase",
+      "C. High-velocity co-innovation across 4+ nodes with decade-out visibility",
+      "D. Xterra epitaxy systems with 40% uniformity improvement"
+    ],
+    "shapes": ["triangle", "diamond", "circle", "square"],
+    "timeRemaining": 60,
+    "correctAnswer": "C"
+  },
+  {
+    "id": 10,
+    "question": "How many monthly active users does Credicorp's Yape platform have as of Q3 2025?",
+    "options": [
+      "A. 18 million users",
+      "B. 12 million users",
+      "C. 15.5 million users",
+      "D. 10 million users"
+    ],
+    "shapes": ["triangle", "diamond", "circle", "square"],
+    "timeRemaining": 60,
+    "correctAnswer": "C"
+  },
+  {
+    "id": 11,
+    "question": "How did Credicorp achieve 19.6% ROE despite Peru's 7th presidential transition in under a decade?",
+    "options": [
+      "A. Significant foreign exchange gains from dollar appreciation",
+      "B. Cost-cutting measures reducing efficiency ratio to 38%",
+      "C. Risk-adjusted NIM expansion to 5.5% with NPL improvements across segments",
+      "D. Insurance underwriting growth of 33% offsetting banking challenges"
+    ],
+    "shapes": ["triangle", "diamond", "circle", "square"],
+    "timeRemaining": 60,
+    "correctAnswer": "C"
+  },
+  {
+    "id": 12,
+    "question": "What is Credicorp's primary risk to achieving 15% net income contribution from Yape by 2028?",
+    "options": [
+      "A. Competition from international fintech platforms entering Peru",
+      "B. Eighth pension fund withdrawal expected Nov 2025-Feb 2026 impacting GDP",
+      "C. Low 12% monetization rate on current transactions",
+      "D. Technology infrastructure limitations for scaling to 18M users"
+    ],
+    "shapes": ["triangle", "diamond", "circle", "square"],
+    "timeRemaining": 60,
+    "correctAnswer": "B"
+  },
+  {
+    "id": 13,
+    "question": "How many copies did Bilibili's 'Escape from Duckoff' game sell within one month of launch?",
+    "options": [
+      "A. 1.5 million copies",
+      "B. Over 3 million copies",
+      "C. 5 million copies",
+      "D. 300,000 copies"
+    ],
+    "shapes": ["triangle", "diamond", "circle", "square"],
+    "timeRemaining": 60,
+    "correctAnswer": "B"
+  },
+  {
+    "id": 14,
+    "question": "Why did Bilibili achieve 153% YoY growth in non-GAAP operating profit despite 17% game revenue decline?",
+    "options": [
+      "A. Cost restructuring reduced operating expenses by 25%",
+      "B. Premium membership revenue surged with new annual plans",
+      "C. Advertising revenue up 23% and gross margin expanded 13th consecutive quarter",
+      "D. Creator economy generated additional high-margin revenue streams"
+    ],
+    "shapes": ["triangle", "diamond", "circle", "square"],
+    "timeRemaining": 60,
+    "correctAnswer": "C"
+  },
+  {
+    "id": 15,
+    "question": "What is Bilibili's core competitive advantage in achieving 10.2% net profit margin?",
+    "options": [
+      "A. Dominant position in Chinese anime with watch time more than doubled",
+      "B. AI-powered advertising with 90% revenue growth from AI advertisers",
+      "C. High-quality content driving 112 min daily engagement and 80% retention",
+      "D. 2.5 million creators with 22% average income growth YoY"
+    ],
+    "shapes": ["triangle", "diamond", "circle", "square"],
+    "timeRemaining": 60,
+    "correctAnswer": "C"
+  },
+  {
+    "id": 16,
+    "question": "What is Loop Capital's new price target for Shake Shack following the November 14 upgrade?",
+    "options": [
+      "A. $98.00",
+      "B. $115.00",
+      "C. $127.00",
+      "D. $92.16"
+    ],
+    "shapes": ["triangle", "diamond", "circle", "square"],
+    "timeRemaining": 60,
+    "correctAnswer": "C"
+  },
+  {
+    "id": 17,
+    "question": "Why did Loop Capital upgrade SHAK despite the stock declining 30% since July 8, 2025?",
+    "options": [
+      "A. Q3 earnings beat expectations with new breakfast menu launch",
+      "B. Competitor closures creating market share opportunities",
+      "C. Attractive valuation at 23x 2026 EV/EBITDA with stable comp sales outlook",
+      "D. International expansion plans announced for 2026"
+    ],
+    "shapes": ["triangle", "diamond", "circle", "square"],
+    "timeRemaining": 60,
+    "correctAnswer": "C"
+  },
+  {
+    "id": 18,
+    "question": "What is the primary driver supporting Loop's 38% upside thesis for Shake Shack?",
+    "options": [
+      "A. Digital transformation driving 49% website traffic increase",
+      "B. Value-focused marketing expected to accelerate comparable sales",
+      "C. Unit expansion at low-double-digit rates with industry-leading returns",
+      "D. Big Shack burger launch showing strong momentum in October"
+    ],
+    "shapes": ["triangle", "diamond", "circle", "square"],
+    "timeRemaining": 60,
+    "correctAnswer": "C"
+  },
+  {
+    "id": 19,
+    "question": "What is Craig-Hallum's maintained price target for Applied Materials after the downgrade?",
+    "options": [
+      "A. $223.23",
+      "B. $174.35",
+      "C. $190.00",
+      "D. $210.00"
+    ],
+    "shapes": ["triangle", "diamond", "circle", "square"],
+    "timeRemaining": 60,
+    "correctAnswer": "C"
+  },
+  {
+    "id": 20,
+    "question": "Why did Craig-Hallum downgrade AMAT despite Q4 FY2025 revenue beating estimates?",
+    "options": [
+      "A. Trade restrictions creating $600M headwind through 2026",
+      "B. ICAPS business slowdown after two years of strong investments",
+      "C. China revenue expected to decline further from 25% to 20%",
+      "D. Growth catalysts multiple quarters away with shares expected rangebound"
+    ],
+    "shapes": ["triangle", "diamond", "circle", "square"],
+    "timeRemaining": 60,
+    "correctAnswer": "D"
+  },
+  {
+    "id": 21,
+    "question": "What is Applied Materials' most significant constraint to near-term growth acceleration?",
+    "options": [
+      "A. Gate-all-around transistor adoption delayed to late 2026",
+      "B. Competition from domestic Chinese equipment manufacturers",
+      "C. Multiple-quarter delay until H2 2026 for foundry/DRAM production ramps",
+      "D. $400M China restriction headwind in fiscal 2025"
+    ],
+    "shapes": ["triangle", "diamond", "circle", "square"],
+    "timeRemaining": 60,
+    "correctAnswer": "C"
+  },
+  {
+    "id": 22,
+    "question": "What was the reported acquisition value of Doti by Salesforce on November 13, 2025?",
+    "options": [
+      "A. $50 million",
+      "B. $7 million",
+      "C. ~$100 million",
+      "D. $200 million"
+    ],
+    "shapes": ["triangle", "diamond", "circle", "square"],
+    "timeRemaining": 60,
+    "correctAnswer": "C"
+  },
+  {
+    "id": 23,
+    "question": "Why did Salesforce acquire Doti specifically for integration with Slack?",
+    "options": [
+      "A. Doti's 6.5 million user base complements Slack's enterprise reach",
+      "B. Doti creates unified agentic search layer across Salesforce products",
+      "C. Doti's 15-minute deployment enables rapid Slack rollout",
+      "D. Israeli AI talent strengthens Salesforce's R&D capabilities"
+    ],
+    "shapes": ["triangle", "diamond", "circle", "square"],
+    "timeRemaining": 60,
+    "correctAnswer": "B"
+  },
+  {
+    "id": 24,
+    "question": "What critical weakness in Salesforce's Agentforce platform does Doti address?",
+    "options": [
+      "A. Lack of conversational AI capabilities for customer interactions",
+      "B. Limited integration between Sales Cloud and Marketing Cloud",
+      "C. Reliable data access across multiple products for AI agent retrieval",
+      "D. Insufficient security controls for role-based access management"
+    ],
+    "shapes": ["triangle", "diamond", "circle", "square"],
+    "timeRemaining": 60,
+    "correctAnswer": "C"
+  },
+  {
+    "id": 25,
+    "question": "At what price did Garrett Motion repurchase shares from Oaktree Capital on November 3, 2025?",
+    "options": [
+      "A. $10.50 per share",
+      "B. $12.42 per share",
+      "C. $15.25 per share",
+      "D. $11.80 per share"
+    ],
+    "shapes": ["triangle", "diamond", "circle", "square"],
+    "timeRemaining": 60,
+    "correctAnswer": "B"
+  },
+  {
+    "id": 26,
+    "question": "Why does Oaktree maintain 16.22% ownership despite selling 5 million shares to Garrett Motion?",
+    "options": [
+      "A. Garrett Motion diluted shares through employee stock compensation",
+      "B. Oaktree purchased additional shares in open market transactions",
+      "C. Strategic reduction from 20%+ historical levels while retaining influence",
+      "D. Share repurchase excluded from beneficial ownership calculations"
+    ],
+    "shapes": ["triangle", "diamond", "circle", "square"],
+    "timeRemaining": 60,
+    "correctAnswer": "C"
+  },
+  {
+    "id": 27,
+    "question": "What is the primary strategic implication of Garrett Motion's $62.1M repurchase from Oaktree?",
+    "options": [
+      "A. Reducing concentrated institutional ownership before potential acquisition",
+      "B. Active capital allocation supporting stock price and shareholder returns",
+      "C. Complying with automotive industry ownership restrictions",
+      "D. Preparing for Oaktree's complete exit from position by 2026"
+    ],
+    "shapes": ["triangle", "diamond", "circle", "square"],
+    "timeRemaining": 60,
+    "correctAnswer": "B"
+  },
+  {
+    "id": 28,
+    "question": "What was Canadian Solar's record quarterly energy storage shipment in Q3 2025?",
+    "options": [
+      "A. 5.1 gigawatt hours",
+      "B. 2.1 gigawatt hours",
+      "C. 2.7 gigawatt hours",
+      "D. 3.1 gigawatt hours"
+    ],
+    "shapes": ["triangle", "diamond", "circle", "square"],
+    "timeRemaining": 60,
+    "correctAnswer": "C"
+  },
+  {
+    "id": 29,
+    "question": "Why did Canadian Solar's solar module gross margin fall below 10% despite beating Q3 guidance?",
+    "options": [
+      "A. Indiana solar cell factory delayed until March 2026",
+      "B. Inventory writedowns from excess capacity in global markets",
+      "C. Low module pricing in global markets pressuring segment margins",
+      "D. Energy storage revenue mix shift reducing overall profitability"
+    ],
+    "shapes": ["triangle", "diamond", "circle", "square"],
+    "timeRemaining": 60,
+    "correctAnswer": "C"
+  },
+  {
+    "id": 30,
+    "question": "What is Canadian Solar's core competitive advantage for data center AI workload opportunities?",
+    "options": [
+      "A. Non-China battery supply chain compliant with US requirements",
+      "B. $3.1 billion e-STORAGE contractual backlog as of October 2025",
+      "C. Kentucky battery factory enabling lithium-ion vertical integration",
+      "D. Advanced system engineering for deeply integrated solar+storage solutions"
+    ],
+    "shapes": ["triangle", "diamond", "circle", "square"],
+    "timeRemaining": 60,
+    "correctAnswer": "D"
+  }
+]
+
+
