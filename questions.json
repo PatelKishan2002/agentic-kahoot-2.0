@@ -388,6 +388,19 @@
     "shapes": ["triangle", "diamond", "circle", "square"],
     "timeRemaining": 60,
     "correctAnswer": "D"
+  },
+  {
+    "id": 31,
+    "question": "What is the sum of CVSS 3.1 scores (CVE-2025-64446, -20353, -43432) + KOMZIFTI's Phase II CR/CRh rate (%)?",
+    "options": [
+      "A. 47.7",
+      "B. 98.4",
+      "C. 34.2",
+      "D. 72.1"
+    ],
+    "shapes": ["triangle", "diamond", "circle", "square"],
+    "timeRemaining": 60,
+    "correctAnswer": "A"
   }
 ]
 

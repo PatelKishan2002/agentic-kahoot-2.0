@@ -4,6 +4,10 @@ const questions = require('./questions.json');
 // Point this at your n8n webhook for the Kahoot agent
 const WEBHOOK_URL = 'http://localhost:5678/webhook/kahoot-bot';
 
+// Batch configuration
+const BATCH_SIZE = 5;
+const BATCH_DELAY_MS = 10000;
+
 const LETTERS = ['A', 'B', 'C', 'D'];
 
 function indexToLetter(idx) {
@@ -65,32 +69,50 @@ async function testQuestion(q) {
   }
 }
 
+function sleep(ms) {
+  return new Promise((resolve) => setTimeout(resolve, ms));
+}
+
 async function main() {
-  console.log('Running parallel tests for Kahoot agent...\n');
+  console.log('Running tests for Kahoot agent in batches...\n');
 
-  const promises = questions.map((q) => testQuestion(q));
-  const results = await Promise.all(promises);
+  const allResults = [];
 
-  let correct = 0;
+  for (let i = 0; i < questions.length; i += BATCH_SIZE) {
+    const batch = questions.slice(i, i + BATCH_SIZE);
+    const batchNumber = Math.floor(i / BATCH_SIZE) + 1;
 
-  for (const r of results) {
-    if (r.isCorrect) correct += 1;
+    console.log(`--- Batch ${batchNumber} (questions ${batch[0].id}–${batch[batch.length - 1].id}) ---`);
 
-    const status = r.isCorrect ? '✅ CORRECT' : '❌ WRONG';
-    const predicted = r.predicted ?? 'null';
+    const batchPromises = batch.map((q) => testQuestion(q));
+    const batchResults = await Promise.all(batchPromises);
 
-    console.log(`[Q${r.id}] ${status}`);
-    console.log(`  Expected: ${r.expected}`);
-    console.log(`  Got     : ${predicted}`);
-    if (r.error) {
-      console.log(`  Error   : ${r.error}`);
+    allResults.push(...batchResults);
+
+    for (const r of batchResults) {
+      const status = r.isCorrect ? '✅ CORRECT' : '❌ WRONG';
+      const predicted = r.predicted ?? 'null';
+
+      console.log(`[Q${r.id}] ${status}`);
+      console.log(`  Expected: ${r.expected}`);
+      console.log(`  Got     : ${predicted}`);
+      if (r.error) {
+        console.log(`  Error   : ${r.error}`);
+      }
+      console.log('');
     }
-    console.log('');
+
+    if (i + BATCH_SIZE < questions.length) {
+      console.log(`Waiting ${BATCH_DELAY_MS}ms before next batch...\n`);
+      await sleep(BATCH_DELAY_MS);
+    }
   }
+
+  const correct = allResults.filter((r) => r.isCorrect).length;
 
   console.log('Summary');
   console.log('-------');
-  console.log(`Correct: ${correct}/${results.length}`);
+  console.log(`Correct: ${correct}/${allResults.length}`);
 }
 
 main().catch((err) => {
